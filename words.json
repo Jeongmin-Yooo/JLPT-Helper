@@ -1,0 +1,3446 @@
+[
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "余暇",
+    "reading": "よか",
+    "meaning": "여가"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "鈍い",
+    "reading": "にぶい",
+    "meaning": "둔하다, 무디다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "検閲",
+    "reading": "けんえつ",
+    "meaning": "검열"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "崇高",
+    "reading": "すうこう",
+    "meaning": "숭고"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "裁く",
+    "reading": "さばく",
+    "meaning": "판가름하다, 중재하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "胸中",
+    "reading": "きょうちゅう",
+    "meaning": "가슴속, 심정"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "合併",
+    "reading": "がっぺい",
+    "meaning": "합병"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "手先",
+    "reading": "てさき",
+    "meaning": "손끝, 손재주"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "ごまかす",
+    "reading": "ごまかす",
+    "meaning": "속이다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "加筆する",
+    "reading": "かひつする",
+    "meaning": "가필하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "ブランク",
+    "reading": "ブランク",
+    "meaning": "공백, 여백"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "うすうす",
+    "reading": "うすうす",
+    "meaning": "희미하게, 어렴풋이"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "脳裏",
+    "reading": "のうり",
+    "meaning": "뇌리"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "着手する",
+    "reading": "ちゃくしゅする",
+    "meaning": "착수하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "始める",
+    "reading": "はじめる",
+    "meaning": "시작하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "トレンド",
+    "reading": "トレンド",
+    "meaning": "트렌드"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "傾向",
+    "reading": "けいこう",
+    "meaning": "경향"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "破格",
+    "reading": "はかく",
+    "meaning": "파격"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "特によい",
+    "reading": "とくによい",
+    "meaning": "특히 좋다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "冷やかす",
+    "reading": "ひやかす",
+    "meaning": "놀리다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "からかう",
+    "reading": "からかう",
+    "meaning": "조롱하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "けげんだ",
+    "reading": "けげんだ",
+    "meaning": "의아하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "不思議そうだ",
+    "reading": "ふしぎそうだ",
+    "meaning": "이상한 듯하다, 신기한 듯하다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "ことごとく",
+    "reading": "ことごとく",
+    "meaning": "모두, 전부, 모조리"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "すべて",
+    "reading": "すべて",
+    "meaning": "모두, 전부, 일체"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "保留",
+    "reading": "ほりゅう",
+    "meaning": "보류"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "緩和",
+    "reading": "かんわ",
+    "meaning": "완화"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "程遠い",
+    "reading": "ほどとおい",
+    "meaning": "좀 멀다, 동떨어지다"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "まろやか",
+    "reading": "まろやか",
+    "meaning": "둥근 모양, 순한 모양"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "脱却",
+    "reading": "だっきゃく",
+    "meaning": "탈각"
+  },
+  {
+    "year": 2025,
+    "part": "기출 어휘",
+    "word": "使いこなす",
+    "reading": "つかいこなす",
+    "meaning": "보람 있게 쓰다, 잘 다루다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "腐敗",
+    "reading": "ふはい",
+    "meaning": "부패"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "粗い",
+    "reading": "あらい",
+    "meaning": "거칠다, 꺼칠꺼칠하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "粘膜",
+    "reading": "ねんまく",
+    "meaning": "점막"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "寿命",
+    "reading": "じゅみょう",
+    "meaning": "수명"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "戒める",
+    "reading": "いましめる",
+    "meaning": "훈계하다, 징계하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "誓約書",
+    "reading": "せいやくしょ",
+    "meaning": "서약서"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "絶叫",
+    "reading": "ぜっきょう",
+    "meaning": "절규"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "背後",
+    "reading": "はいご",
+    "meaning": "등 뒤, 배후"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "抱負",
+    "reading": "ほうふ",
+    "meaning": "포부"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "侮る",
+    "reading": "あなどる",
+    "meaning": "깔보다, 업신여기다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "筋道",
+    "reading": "すじみち",
+    "meaning": "조리"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "奔放な",
+    "reading": "ほんぽうな",
+    "meaning": "분방한"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "根底",
+    "reading": "こんてい",
+    "meaning": "근저, 근본"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "返上する",
+    "reading": "へんじょうする",
+    "meaning": "반납하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "取り次ぐ",
+    "reading": "とりつぐ",
+    "meaning": "전하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "難航している",
+    "reading": "なんこうしている",
+    "meaning": "난항을 겪고 있다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "交錯する",
+    "reading": "こうさくする",
+    "meaning": "교착하다, 뒤얽히다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "がやがやと",
+    "reading": "がやがやと",
+    "meaning": "왁자지껄"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "足手まとい",
+    "reading": "あしでまとい",
+    "meaning": "거치적거림, 짐"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "適応",
+    "reading": "てきおう",
+    "meaning": "적응"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "掲げる",
+    "reading": "かかげる",
+    "meaning": "내걸다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "足止めされる",
+    "reading": "あしどめされる",
+    "meaning": "발이 묶이다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "払拭",
+    "reading": "ふっしょく",
+    "meaning": "불식"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "へとへとになる",
+    "reading": "へとへとになる",
+    "meaning": "녹초가 되다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "踏襲する",
+    "reading": "とうしゅうする",
+    "meaning": "답습하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "とっさに",
+    "reading": "とっさに",
+    "meaning": "순간적으로, 바로"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "委託する",
+    "reading": "いたくする",
+    "meaning": "위탁하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "すがすがしい",
+    "reading": "すがすがしい",
+    "meaning": "상쾌한, 후련한"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "工面する",
+    "reading": "くめんする",
+    "meaning": "마련하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "ぞんざいな",
+    "reading": "ぞんざいな",
+    "meaning": "함부로 하는, 거친"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "うなだれる",
+    "reading": "うなだれる",
+    "meaning": "고개를 떨구다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "打撃",
+    "reading": "だげき",
+    "meaning": "타격"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "手腕",
+    "reading": "しゅわん",
+    "meaning": "수완"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "ロスする",
+    "reading": "ロスする",
+    "meaning": "낭비하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "おろそかになる",
+    "reading": "おろそかになる",
+    "meaning": "소홀해지다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "目下",
+    "reading": "もっか",
+    "meaning": "현재, 지금의"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "請け負う",
+    "reading": "うけおう",
+    "meaning": "맡다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "進呈する",
+    "reading": "しんていする",
+    "meaning": "진정하다, 드리다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "風潮",
+    "reading": "ふうちょう",
+    "meaning": "풍조"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "もたらす",
+    "reading": "もたらす",
+    "meaning": "가져오다, 초래하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "撤回する",
+    "reading": "てっかいする",
+    "meaning": "철회하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "コンスタントに",
+    "reading": "コンスタントに",
+    "meaning": "꾸준히"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "補填する",
+    "reading": "ほてんする",
+    "meaning": "보충하다, 채우다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "ずばりと",
+    "reading": "ずばりと",
+    "meaning": "딱, 정곡을 정확히 찌르는 모양"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "加工する",
+    "reading": "かこうする",
+    "meaning": "가공하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "養う",
+    "reading": "やしなう",
+    "meaning": "양육하다, 기르다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "資質",
+    "reading": "ししつ",
+    "meaning": "자질"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "正当な",
+    "reading": "せいとうな",
+    "meaning": "정당한"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "ありきたりだ",
+    "reading": "ありきたりだ",
+    "meaning": "흔하다"
+  },
+  {
+    "year": 2024,
+    "part": "기출 어휘",
+    "word": "間柄",
+    "reading": "あいだがら",
+    "meaning": "관계"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "騒然とする",
+    "reading": "そうぜんとする",
+    "meaning": "시끄럽다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "諭す",
+    "reading": "さとす",
+    "meaning": "잘 타이르다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "秩序",
+    "reading": "ちつじょ",
+    "meaning": "질서"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "潜伏",
+    "reading": "せんぷく",
+    "meaning": "잠복"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "朗らかだ",
+    "reading": "ほがらかだ",
+    "meaning": "명랑한"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "振興",
+    "reading": "しんこう",
+    "meaning": "진흥"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "軌跡",
+    "reading": "きせき",
+    "meaning": "궤적"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "偏り",
+    "reading": "かたより",
+    "meaning": "편견, 치우침"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "矛盾",
+    "reading": "むじゅん",
+    "meaning": "모순"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "誇張",
+    "reading": "こちょう",
+    "meaning": "과장"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "賄う",
+    "reading": "まかなう",
+    "meaning": "식사를 제공하다, 꾸려 나가다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "軽率な",
+    "reading": "けいそつな",
+    "meaning": "경솔한"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "行き届いている",
+    "reading": "ゆきとどいている",
+    "meaning": "잘 되어 있다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "快挙",
+    "reading": "かいきょ",
+    "meaning": "쾌거"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "助長する",
+    "reading": "じょちょうする",
+    "meaning": "조장하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "見返り",
+    "reading": "みかえり",
+    "meaning": "대가, 보상"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "結成される",
+    "reading": "けっせいされる",
+    "meaning": "결성되다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "手配",
+    "reading": "てはい",
+    "meaning": "준비"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "つくづく",
+    "reading": "つくづく",
+    "meaning": "절실히"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "ほぐれる",
+    "reading": "ほぐれる",
+    "meaning": "풀리다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "懸念される",
+    "reading": "けねんされる",
+    "meaning": "염려되다, 우려되다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "やつれている",
+    "reading": "やつれている",
+    "meaning": "야위어 있다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "奮闘する",
+    "reading": "ふんとうする",
+    "meaning": "분투하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "不慮",
+    "reading": "ふりょ",
+    "meaning": "뜻밖"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "根こそぎ",
+    "reading": "ねこそぎ",
+    "meaning": "전부, 몽땅"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "没頭する",
+    "reading": "ぼっとうする",
+    "meaning": "몰두하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "尺度",
+    "reading": "しゃくど",
+    "meaning": "척도"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "わずらわしい",
+    "reading": "わずらわしい",
+    "meaning": "성가신, 까다로운"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "肝心な",
+    "reading": "かんじんな",
+    "meaning": "중요한"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "はかどる",
+    "reading": "はかどる",
+    "meaning": "진척되다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "辛抱",
+    "reading": "しんぼう",
+    "meaning": "참음, 참고 견딤"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "しきたり",
+    "reading": "しきたり",
+    "meaning": "관습, 관례"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "兆し",
+    "reading": "きざし",
+    "meaning": "조짐, 징조"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "収容する",
+    "reading": "しゅうようする",
+    "meaning": "수용하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "目がさえる",
+    "reading": "めがさえる",
+    "meaning": "잠이 안 오다, 눈이 말똥말똥하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "痛烈な",
+    "reading": "つうれつな",
+    "meaning": "통렬한"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "完結する",
+    "reading": "かんけつする",
+    "meaning": "완결되다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "もろくなる",
+    "reading": "もろくなる",
+    "meaning": "약해지다, 무너지기 쉽다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "解約する",
+    "reading": "かいやくする",
+    "meaning": "해약하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "特産",
+    "reading": "とくさん",
+    "meaning": "특산"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "問い詰められる",
+    "reading": "といつめられる",
+    "meaning": "추궁당하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "改修する",
+    "reading": "かいしゅうする",
+    "meaning": "개수하다, 수리하다"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "手厚く",
+    "reading": "てあつく",
+    "meaning": "극진히"
+  },
+  {
+    "year": 2023,
+    "part": "기출 어휘",
+    "word": "デマ",
+    "reading": "デマ",
+    "meaning": "헛소문, 유언비어"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "勇敢に",
+    "reading": "ゆうかんに",
+    "meaning": "용감하게"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "忠告",
+    "reading": "ちゅうこく",
+    "meaning": "충고"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "慕う",
+    "reading": "したう",
+    "meaning": "경모하다, 깊이 존경하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "施錠",
+    "reading": "せじょう",
+    "meaning": "자물쇠를 채움"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "沈下",
+    "reading": "ちんか",
+    "meaning": "침하, 물 속에 가라앉음"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "阻まれる",
+    "reading": "はばまれる",
+    "meaning": "가로막히다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "監督",
+    "reading": "かんとく",
+    "meaning": "감독"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "派生",
+    "reading": "はせい",
+    "meaning": "파생"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "透ける",
+    "reading": "すける",
+    "meaning": "비쳐 보이다, 들여다 보이다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "恩恵",
+    "reading": "おんけい",
+    "meaning": "은혜"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "臨む",
+    "reading": "のぞむ",
+    "meaning": "임하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "如実に",
+    "reading": "にょじつに",
+    "meaning": "여실히, 있는 그대로"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "軽快な",
+    "reading": "けいかいな",
+    "meaning": "경쾌한"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "サイクル",
+    "reading": "サイクル",
+    "meaning": "사이클"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "仲裁",
+    "reading": "ちゅうさい",
+    "meaning": "중재"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "しわざ",
+    "reading": "しわざ",
+    "meaning": "짓, 소행"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "発覚",
+    "reading": "はっかく",
+    "meaning": "발각"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "すべすべ",
+    "reading": "すべすべ",
+    "meaning": "매끈매끈"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "相容れない",
+    "reading": "あいいれない",
+    "meaning": "서로 맞지 않다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "保護",
+    "reading": "ほご",
+    "meaning": "보호"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "忠実に",
+    "reading": "ちゅうじつに",
+    "meaning": "충실히"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "すくい上げる",
+    "reading": "すくいあげる",
+    "meaning": "떠내다, 건져 올리다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "念願",
+    "reading": "ねんがん",
+    "meaning": "염원"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "ピント",
+    "reading": "ピント",
+    "meaning": "핀트, 초점"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "食い込む",
+    "reading": "くいこむ",
+    "meaning": "파고들다, 차지하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "まぎれもなく",
+    "reading": "まぎれもなく",
+    "meaning": "틀림없이"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "触発される",
+    "reading": "しょくはつされる",
+    "meaning": "촉발되다, 자극되다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "弱った",
+    "reading": "よわった",
+    "meaning": "질렸다, 곤란했다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "奔放な",
+    "reading": "ほんぽうな",
+    "meaning": "제멋대로의, 자유로운"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "いくぶん",
+    "reading": "いくぶん",
+    "meaning": "약간"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "分担",
+    "reading": "ぶんたん",
+    "meaning": "분담"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "てきぱき",
+    "reading": "てきぱき",
+    "meaning": "척척"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "調達した",
+    "reading": "ちょうたつした",
+    "meaning": "조달했다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "穏やかな",
+    "reading": "おだやかな",
+    "meaning": "온화한"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "場所",
+    "reading": "ばしょ",
+    "meaning": "장소"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "張りつめる",
+    "reading": "はりつめる",
+    "meaning": "팽팽하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "あどけない",
+    "reading": "あどけない",
+    "meaning": "천진난만한"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "結末",
+    "reading": "けつまつ",
+    "meaning": "결말"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "そそる",
+    "reading": "そそる",
+    "meaning": "돋우다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "遮断する",
+    "reading": "しゃだんする",
+    "meaning": "차단하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "要請",
+    "reading": "ようせい",
+    "meaning": "요청"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "ぎこちない",
+    "reading": "ぎこちない",
+    "meaning": "어색하다, 딱딱하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "断じて",
+    "reading": "だんじて",
+    "meaning": "결코"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "出荷",
+    "reading": "しゅっか",
+    "meaning": "출하"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "譲る",
+    "reading": "ゆずる",
+    "meaning": "넘겨주다, 양도하다"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "底力",
+    "reading": "そこぢから",
+    "meaning": "저력"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "絶大な",
+    "reading": "ぜつだいな",
+    "meaning": "절대적인"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "手痛い",
+    "reading": "ていたい",
+    "meaning": "뼈아픈, 심한"
+  },
+  {
+    "year": 2022,
+    "part": "기출 어휘",
+    "word": "誘致する",
+    "reading": "ゆうちする",
+    "meaning": "유치하다"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "てきぱきと",
+    "reading": "てきぱきと",
+    "meaning": "재깍재깍, 척척"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "遺憾",
+    "reading": "いかん",
+    "meaning": "유감"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "閉鎖",
+    "reading": "へいさ",
+    "meaning": "폐쇄"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "心遣い",
+    "reading": "こころづかい",
+    "meaning": "마음을 씀, 걱정함"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "憤った",
+    "reading": "いきどおった",
+    "meaning": "분개했다"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "貧富",
+    "reading": "ひんぷ",
+    "meaning": "빈부"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "治癒",
+    "reading": "ちゆ",
+    "meaning": "치유"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "却下",
+    "reading": "きゃっか",
+    "meaning": "각하"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "旺盛",
+    "reading": "おうせい",
+    "meaning": "왕성"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "施されている",
+    "reading": "ほどこされている",
+    "meaning": "덧붙이다, 베풀어져 있다"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "余波",
+    "reading": "よは",
+    "meaning": "여파"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "目先",
+    "reading": "めさき",
+    "meaning": "눈앞"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "ぎくしゃく",
+    "reading": "ぎくしゃく",
+    "meaning": "어색하고 부자연스러운 모양"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "担う",
+    "reading": "になう",
+    "meaning": "짊어지다"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "寡黙",
+    "reading": "かもく",
+    "meaning": "과묵"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "紛糾した",
+    "reading": "ふんきゅうした",
+    "meaning": "분규했다"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "ろくに",
+    "reading": "ろくに",
+    "meaning": "제대로, 만족스럽게"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "スケール",
+    "reading": "スケール",
+    "meaning": "스케일"
+  },
+  {
+    "year": 2021,
+    "part": "기출 어휘",
+    "word": "寄与",
+    "reading": "きよ",
+    "meaning": "기여"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "干渉",
+    "reading": "かんしょう",
+    "meaning": "간섭"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "粘る",
+    "reading": "ねばる",
+    "meaning": "끈덕지게 버티다"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "巧妙",
+    "reading": "こうみょう",
+    "meaning": "교묘, 교묘함"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "促す",
+    "reading": "うながす",
+    "meaning": "촉구하다"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "措置",
+    "reading": "そち",
+    "meaning": "조치"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "振興",
+    "reading": "しんこう",
+    "meaning": "진흥"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "クレーム",
+    "reading": "クレーム",
+    "meaning": "클레임"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "経緯",
+    "reading": "けいい",
+    "meaning": "경위"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "壮大",
+    "reading": "そうだい",
+    "meaning": "장대함, 웅장함"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "みっちり",
+    "reading": "みっちり",
+    "meaning": "착실히, 충실히"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "撤去",
+    "reading": "てっきょ",
+    "meaning": "철거"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "危ぶむ",
+    "reading": "あやぶむ",
+    "meaning": "위태로워하다"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "うずうず",
+    "reading": "うずうず",
+    "meaning": "근질근질"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "エキスパート",
+    "reading": "エキスパート",
+    "meaning": "엑스퍼트, 전문가"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "凝視",
+    "reading": "ぎょうし",
+    "meaning": "응시, 뚫어지게 봄"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "架空",
+    "reading": "かくう",
+    "meaning": "가공, 상상으로 만듦"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "かねがね",
+    "reading": "かねがね",
+    "meaning": "전부터, 이미"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "当面",
+    "reading": "とうめん",
+    "meaning": "당분간"
+  },
+  {
+    "year": 2020,
+    "part": "기출 어휘",
+    "word": "ぼやく",
+    "reading": "ぼやく",
+    "meaning": "투덜거리다, 불평하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "猛烈",
+    "reading": "もうれつ",
+    "meaning": "맹렬함"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "崩れやすい",
+    "reading": "くずれやすい",
+    "meaning": "무너지기 쉽다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "履歴",
+    "reading": "りれき",
+    "meaning": "이력"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "披露",
+    "reading": "ひろう",
+    "meaning": "피로, 공표함"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "執着",
+    "reading": "しゅうちゃく",
+    "meaning": "집착"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "貢献",
+    "reading": "こうけん",
+    "meaning": "공헌"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "克服",
+    "reading": "こくふく",
+    "meaning": "극복"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "繁殖",
+    "reading": "はんしょく",
+    "meaning": "번식"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "映える",
+    "reading": "はえる",
+    "meaning": "빛나다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "砕ける",
+    "reading": "くだける",
+    "meaning": "부서지다, 깨지다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "債務",
+    "reading": "さいむ",
+    "meaning": "채무"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "潔い",
+    "reading": "いさぎよい",
+    "meaning": "떳떳하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "センサー",
+    "reading": "センサー",
+    "meaning": "센서"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "感知する",
+    "reading": "かんちする",
+    "meaning": "감지하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "壮大な",
+    "reading": "そうだいな",
+    "meaning": "장대한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "実現した",
+    "reading": "じつげんした",
+    "meaning": "실현했다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "心地よく",
+    "reading": "ここちよく",
+    "meaning": "기분 좋게"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "響き",
+    "reading": "ひびき",
+    "meaning": "울림"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "従事",
+    "reading": "じゅうじ",
+    "meaning": "종사"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "にじむ",
+    "reading": "にじむ",
+    "meaning": "번지다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "禁物",
+    "reading": "きんもつ",
+    "meaning": "금물"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "ひしひしと",
+    "reading": "ひしひしと",
+    "meaning": "절실히"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "精力的に",
+    "reading": "せいりょくてきに",
+    "meaning": "정력적으로"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "推移",
+    "reading": "すいい",
+    "meaning": "추이"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "ずっしりと",
+    "reading": "ずっしりと",
+    "meaning": "묵직하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "表明した",
+    "reading": "ひょうめいした",
+    "meaning": "표명했다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "気がかり",
+    "reading": "きがかり",
+    "meaning": "걱정, 마음에 걸림"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "危ぶまれて",
+    "reading": "あやぶまれて",
+    "meaning": "걱정되어서"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "歴然としている",
+    "reading": "れきぜんとしている",
+    "meaning": "뚜렷하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "コンパクトな",
+    "reading": "コンパクトな",
+    "meaning": "아담한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "小型の",
+    "reading": "こがたの",
+    "meaning": "소형의"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "極力",
+    "reading": "きょくりょく",
+    "meaning": "극력, 힘껏"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "できるだけ",
+    "reading": "できるだけ",
+    "meaning": "가능한 한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "つぶやく",
+    "reading": "つぶやく",
+    "meaning": "중얼거리다, 투덜대다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "小さな声で言う",
+    "reading": "ちいさなこえでいう",
+    "meaning": "작은 목소리로 말하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "不審な",
+    "reading": "ふしんな",
+    "meaning": "수상한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "怪しい",
+    "reading": "あやしい",
+    "meaning": "수상한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "ばててしまった",
+    "reading": "ばててしまった",
+    "meaning": "지쳐 버렸다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "疲れてしまった",
+    "reading": "つかれてしまった",
+    "meaning": "지쳐 버렸다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "まっとうする",
+    "reading": "まっとうする",
+    "meaning": "완수하다, 다하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "完了する",
+    "reading": "かんりょうする",
+    "meaning": "완료하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "珍しい",
+    "reading": "めずらしい",
+    "meaning": "드문, 희귀한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "異例の",
+    "reading": "いれいの",
+    "meaning": "이례적인"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "打ち込んだ",
+    "reading": "うちこんだ",
+    "meaning": "몰두한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "熱中した",
+    "reading": "ねっちゅうした",
+    "meaning": "열중한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "ルーズな",
+    "reading": "ルーズな",
+    "meaning": "허술한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "だらしない",
+    "reading": "だらしない",
+    "meaning": "야무지지 못한, 허술한"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "脈絡",
+    "reading": "みゃくらく",
+    "meaning": "맥락"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "つながり",
+    "reading": "つながり",
+    "meaning": "연계, 연결"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "つぶさに",
+    "reading": "つぶさに",
+    "meaning": "자세히, 구체적으로"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "詳細に",
+    "reading": "しょうさいに",
+    "meaning": "상세하게"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "吟味する",
+    "reading": "ぎんみする",
+    "meaning": "음미하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "検討する",
+    "reading": "けんとうする",
+    "meaning": "검토하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "簡素になる",
+    "reading": "かんそになる",
+    "meaning": "간소해진다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "ほほえましい",
+    "reading": "ほほえましい",
+    "meaning": "흐뭇하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "様相",
+    "reading": "ようそう",
+    "meaning": "양상, 모양, 모습"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "要望",
+    "reading": "ようぼう",
+    "meaning": "요망"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "繁盛する",
+    "reading": "はんじょうする",
+    "meaning": "번창하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "ひたむきな",
+    "reading": "ひたむきな",
+    "meaning": "한결같은"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "解明する",
+    "reading": "かいめいする",
+    "meaning": "풀어내다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "目安に",
+    "reading": "めやすに",
+    "meaning": "목표로"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "交える",
+    "reading": "まじえる",
+    "meaning": "섞다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "覆す",
+    "reading": "くつがえす",
+    "meaning": "뒤집어 엎다, 뒤엎다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "くじける",
+    "reading": "くじける",
+    "meaning": "좌절하다"
+  },
+  {
+    "year": 2019,
+    "part": "기출 어휘",
+    "word": "互角",
+    "reading": "ごかく",
+    "meaning": "호각, 백중함"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "回顧",
+    "reading": "かいこ",
+    "meaning": "회고"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "自粛",
+    "reading": "じしゅく",
+    "meaning": "자숙"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "豪快",
+    "reading": "ごうかい",
+    "meaning": "호쾌함"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "膨大",
+    "reading": "ぼうだい",
+    "meaning": "방대함"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "偽り",
+    "reading": "いつわり",
+    "meaning": "거짓"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "戒める",
+    "reading": "いましめる",
+    "meaning": "경고하다, 제지하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "忍耐",
+    "reading": "にんたい",
+    "meaning": "인내"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "滞る",
+    "reading": "とどこおる",
+    "meaning": "정체되다, 막히다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "嫌悪感",
+    "reading": "けんおかん",
+    "meaning": "혐오감"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "丘陵",
+    "reading": "きゅうりょう",
+    "meaning": "구릉"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "募る",
+    "reading": "つのる",
+    "meaning": "모집하다, 모으다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "驚嘆",
+    "reading": "きょうたん",
+    "meaning": "경탄"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "在庫",
+    "reading": "ざいこ",
+    "meaning": "재고"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "遮断",
+    "reading": "しゃだん",
+    "meaning": "차단"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "言及",
+    "reading": "げんきゅう",
+    "meaning": "언급"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "起用",
+    "reading": "きよう",
+    "meaning": "기용"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "多角的",
+    "reading": "たかくてき",
+    "meaning": "다각적"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "せかせかと",
+    "reading": "せかせかと",
+    "meaning": "성급하게, 침착하지 못하게"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "リスク",
+    "reading": "リスク",
+    "meaning": "위험"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "がらりと",
+    "reading": "がらりと",
+    "meaning": "확, 싹"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "解除",
+    "reading": "かいじょ",
+    "meaning": "해제"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "駆けつける",
+    "reading": "かけつける",
+    "meaning": "서둘러 가다, 급히 달려가다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "盛大に",
+    "reading": "せいだいに",
+    "meaning": "성대하게"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "堅実",
+    "reading": "けんじつ",
+    "meaning": "견실함"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "なだめる",
+    "reading": "なだめる",
+    "meaning": "달래다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "レイアウト",
+    "reading": "レイアウト",
+    "meaning": "레이아웃"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "すみやかに",
+    "reading": "すみやかに",
+    "meaning": "빨리, 신속히"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "できるだけ早く",
+    "reading": "できるだけはやく",
+    "meaning": "가능한 한 빨리"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "漠然",
+    "reading": "ばくぜん",
+    "meaning": "막연함"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "ぼんやりしている",
+    "reading": "ぼんやりしている",
+    "meaning": "어렴풋하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "妨害する",
+    "reading": "ぼうがいする",
+    "meaning": "방해하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "じゃまする",
+    "reading": "じゃまする",
+    "meaning": "방해하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "エレガントな",
+    "reading": "エレガントな",
+    "meaning": "우아한"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "上品な",
+    "reading": "じょうひんな",
+    "meaning": "고상한, 품위 있는"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "つかの間",
+    "reading": "つかのま",
+    "meaning": "잠깐 동안, 순간"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "短い間",
+    "reading": "みじかいあいだ",
+    "meaning": "잠깐 동안"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "しくじる",
+    "reading": "しくじる",
+    "meaning": "망치다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "失敗する",
+    "reading": "しっぱいする",
+    "meaning": "실패하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "スライスして",
+    "reading": "スライスして",
+    "meaning": "슬라이스해서"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "薄く切って",
+    "reading": "うすくきって",
+    "meaning": "얇게 잘라서"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "めいめいに",
+    "reading": "めいめいに",
+    "meaning": "각각에게"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "一人一人に",
+    "reading": "ひとりひとりに",
+    "meaning": "한 사람 한 사람에게"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "克明に",
+    "reading": "こくめいに",
+    "meaning": "극명하게"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "詳しくて",
+    "reading": "くわしくて",
+    "meaning": "자세하고"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "丁寧に",
+    "reading": "ていねいに",
+    "meaning": "정성껏"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "手立て",
+    "reading": "てだて",
+    "meaning": "방법, 방도"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "方法",
+    "reading": "ほうほう",
+    "meaning": "방법"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "ありありと",
+    "reading": "ありありと",
+    "meaning": "뚜렷이, 똑똑히"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "はっきり",
+    "reading": "はっきり",
+    "meaning": "분명히, 확실히"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "しぶっている",
+    "reading": "しぶっている",
+    "meaning": "주저하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "なかなかしようとしない",
+    "reading": "なかなかしようとしない",
+    "meaning": "좀처럼 하려고 하지 않다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "巧み",
+    "reading": "たくみ",
+    "meaning": "솜씨가 좋음"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "乗り出す",
+    "reading": "のりだす",
+    "meaning": "적극적으로 나서다, 착수하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "心当たり",
+    "reading": "こころあたり",
+    "meaning": "짐작 가는 곳"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "備え付ける",
+    "reading": "そなえつける",
+    "meaning": "비치하다, 설비하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "交錯",
+    "reading": "こうさく",
+    "meaning": "교착, 이리저리 뒤섞임"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "配属",
+    "reading": "はいぞく",
+    "meaning": "배속"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "作動",
+    "reading": "さどう",
+    "meaning": "작동"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "基調",
+    "reading": "きちょう",
+    "meaning": "기조, 바탕"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "面識",
+    "reading": "めんしき",
+    "meaning": "면식, 안면"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "抜粋",
+    "reading": "ばっすい",
+    "meaning": "발췌"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "しぶとい",
+    "reading": "しぶとい",
+    "meaning": "고집이 세다, 완고하다"
+  },
+  {
+    "year": 2018,
+    "part": "기출 어휘",
+    "word": "かさばる",
+    "reading": "かさばる",
+    "meaning": "부피가 커지다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "潤す",
+    "reading": "うるおす",
+    "meaning": "축이다, 적시다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "傾斜する",
+    "reading": "けいしゃする",
+    "meaning": "경사지다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "開拓",
+    "reading": "かいたく",
+    "meaning": "개척"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "了承",
+    "reading": "りょうしょう",
+    "meaning": "승낙, 납득, 양해"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "殺菌",
+    "reading": "さっきん",
+    "meaning": "살균"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "阻まれる",
+    "reading": "はばまれる",
+    "meaning": "저지되다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "復興",
+    "reading": "ふっこう",
+    "meaning": "부흥"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "指図",
+    "reading": "さしず",
+    "meaning": "지시, 지휘"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "託される",
+    "reading": "たくされる",
+    "meaning": "맡겨지다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "暴露",
+    "reading": "ばくろ",
+    "meaning": "폭로"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "怠る",
+    "reading": "おこたる",
+    "meaning": "게을리하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "巡り",
+    "reading": "めぐり",
+    "meaning": "한 바퀴 돎, 여기저기 들름"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "一環",
+    "reading": "いっかん",
+    "meaning": "일환"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "よみがえる",
+    "reading": "よみがえる",
+    "meaning": "되살아나다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "たたえる",
+    "reading": "たたえる",
+    "meaning": "칭찬하다, 기리다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "シェアを占める",
+    "reading": "シェアをしめる",
+    "meaning": "점유율을 차지하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "経歴",
+    "reading": "けいれき",
+    "meaning": "경력"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "逸脱する",
+    "reading": "いつだつする",
+    "meaning": "목적에서 벗어나다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "コンスタントに",
+    "reading": "コンスタントに",
+    "meaning": "꾸준히"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "はじく",
+    "reading": "はじく",
+    "meaning": "튕기다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "念願",
+    "reading": "ねんがん",
+    "meaning": "염원"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "非はない",
+    "reading": "ひはない",
+    "meaning": "잘못은 없다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "もっぱら",
+    "reading": "もっぱら",
+    "meaning": "오로지, 한결같이"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "打診",
+    "reading": "だしん",
+    "meaning": "타진"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "いとも簡単に",
+    "reading": "いともかんたんに",
+    "meaning": "아주 간단히"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "まちまち",
+    "reading": "まちまち",
+    "meaning": "제각각, 각기 다름"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "粘り強く",
+    "reading": "ねばりづよく",
+    "meaning": "끈기 있게"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "あきらめずに",
+    "reading": "あきらめずに",
+    "meaning": "포기하지 않고"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "入念に",
+    "reading": "にゅうねんに",
+    "meaning": "자세히, 정성 들여"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "細かく丁寧に",
+    "reading": "こまかくていねいに",
+    "meaning": "세심하게 공들여"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "うすうす気づく",
+    "reading": "うすうすきづく",
+    "meaning": "어렴풋이 깨닫다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "なんとなく",
+    "reading": "なんとなく",
+    "meaning": "왠지 모르게"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "難点",
+    "reading": "なんてん",
+    "meaning": "난점"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "不安なところ",
+    "reading": "ふあんなところ",
+    "meaning": "불안한 부분"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "むっとしたようだった",
+    "reading": "むっとしたようだった",
+    "meaning": "화가 치민 듯했다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "怒ったような顔",
+    "reading": "おこったようなかお",
+    "meaning": "화가 난 듯한 표정"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "照会する",
+    "reading": "しょうかいする",
+    "meaning": "조회하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "問い合わせる",
+    "reading": "といあわせる",
+    "meaning": "문의하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "抱負",
+    "reading": "ほうふ",
+    "meaning": "포부"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "決意",
+    "reading": "けつい",
+    "meaning": "결의"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "ゆとり",
+    "reading": "ゆとり",
+    "meaning": "여유"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "余裕",
+    "reading": "よゆう",
+    "meaning": "여유"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "若干",
+    "reading": "じゃっかん",
+    "meaning": "약간"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "わずかに",
+    "reading": "わずかに",
+    "meaning": "조금"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "撤回した",
+    "reading": "てっかいした",
+    "meaning": "철회했다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "取り消した",
+    "reading": "とりけした",
+    "meaning": "취소했다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "張り合っている",
+    "reading": "はりあっている",
+    "meaning": "경쟁하고 있다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "競い合っている",
+    "reading": "きそいあっている",
+    "meaning": "경쟁하고 있다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "かたくな",
+    "reading": "かたくな",
+    "meaning": "완고한"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "頑固な",
+    "reading": "がんこな",
+    "meaning": "완고한"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "昇進",
+    "reading": "しょうしん",
+    "meaning": "승진"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "発足",
+    "reading": "ほっそく",
+    "meaning": "발족, 단체 등의 활동이 시작됨"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "重複",
+    "reading": "じゅうふく",
+    "meaning": "중복"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "緊密だ",
+    "reading": "きんみつだ",
+    "meaning": "긴밀하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "配布",
+    "reading": "はいふ",
+    "meaning": "배포"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "提起",
+    "reading": "ていき",
+    "meaning": "제기"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "拠点",
+    "reading": "きょてん",
+    "meaning": "거점"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "遂げる",
+    "reading": "とげる",
+    "meaning": "이루다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "滅びる",
+    "reading": "ほろびる",
+    "meaning": "멸망하다, 쇠퇴하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "見落とす",
+    "reading": "みおとす",
+    "meaning": "빠뜨리다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "真っ先",
+    "reading": "まっさき",
+    "meaning": "맨 먼저"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "うなだれる",
+    "reading": "うなだれる",
+    "meaning": "고개를 숙이다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～限り",
+    "reading": "かぎり",
+    "meaning": "~하는 한"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～とすれば",
+    "reading": "とすれば",
+    "meaning": "~라고 가정하면"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～て否めない",
+    "reading": "ていなめない",
+    "meaning": "~부정할 수 없다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "お/ご～なさる",
+    "reading": "お/ご～なさる",
+    "meaning": "~하시다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～において",
+    "reading": "において",
+    "meaning": "~에서"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～た末に",
+    "reading": "たすえに",
+    "meaning": "~한 끝에"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～つもりだ",
+    "reading": "つもりだ",
+    "meaning": "~할 테야"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～のみだ",
+    "reading": "のみだ",
+    "meaning": "~할 뿐이다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～っこない",
+    "reading": "っこない",
+    "meaning": "~할 리 없다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～という",
+    "reading": "という",
+    "meaning": "~라는"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～なくして",
+    "reading": "なくして",
+    "meaning": "~없이"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～にかけては",
+    "reading": "にかけては",
+    "meaning": "~에 있어서는"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～にしろ",
+    "reading": "にしろ",
+    "meaning": "~라고 해도"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～ては",
+    "reading": "ては",
+    "meaning": "~해서는"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～に先立ち",
+    "reading": "にさきだち",
+    "meaning": "~에 앞서"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～がゆえに",
+    "reading": "がゆえに",
+    "meaning": "~때문에"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～なら",
+    "reading": "なら",
+    "meaning": "~할 거라면"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～させる",
+    "reading": "させる",
+    "meaning": "~시키다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "お/ご～願う",
+    "reading": "お/ご～ねがう",
+    "meaning": "~을 부탁드리다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～に至らない",
+    "reading": "にいたらない",
+    "meaning": "~까지는 아니더라도"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～までも",
+    "reading": "までも",
+    "meaning": "~아니더라도"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～なんか",
+    "reading": "なんか",
+    "meaning": "~따위"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～つつある",
+    "reading": "つつある",
+    "meaning": "~하고 있다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～とする",
+    "reading": "とする",
+    "meaning": "~로 하다"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～ことから",
+    "reading": "ことから",
+    "meaning": "~때문에"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～ような",
+    "reading": "ような",
+    "meaning": "~와 같은"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～によって",
+    "reading": "によって",
+    "meaning": "~에 의해"
+  },
+  {
+    "year": 2017,
+    "part": "기출 어휘",
+    "word": "～として",
+    "reading": "として",
+    "meaning": "~로써"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "人脈",
+    "reading": "じんみゃく",
+    "meaning": "인맥"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "賢い",
+    "reading": "かしこい",
+    "meaning": "현명하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "顕著に",
+    "reading": "けんちょに",
+    "meaning": "현저하게"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "多岐にわたる",
+    "reading": "たきにわたる",
+    "meaning": "여러 갈래에 걸치다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "廃れる",
+    "reading": "すたれる",
+    "meaning": "스러지다, 유행하지 않게 되다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "相場",
+    "reading": "そうば",
+    "meaning": "시세"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "樹木",
+    "reading": "じゅもく",
+    "meaning": "수목"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "蓄える",
+    "reading": "たくわえる",
+    "meaning": "대비해 두다, 저장하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "陳列",
+    "reading": "ちんれつ",
+    "meaning": "진열"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "華やか",
+    "reading": "はなやか",
+    "meaning": "화려함"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "鑑定",
+    "reading": "かんてい",
+    "meaning": "감정"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "偏る",
+    "reading": "かたよる",
+    "meaning": "치우치다, 기울다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "基盤",
+    "reading": "きばん",
+    "meaning": "기반"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "すんなり",
+    "reading": "すんなり",
+    "meaning": "척척, 순조롭게"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "見かける",
+    "reading": "みかける",
+    "meaning": "언뜻 보다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "一掃する",
+    "reading": "いっそうする",
+    "meaning": "일소하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "染みる",
+    "reading": "しみる",
+    "meaning": "스며들다, 배다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "愛着",
+    "reading": "あいちゃく",
+    "meaning": "애착"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "ノウハウ",
+    "reading": "ノウハウ",
+    "meaning": "노하우"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "教訓",
+    "reading": "きょうくん",
+    "meaning": "교훈"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "センス",
+    "reading": "センス",
+    "meaning": "센스"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "流出",
+    "reading": "りゅうしゅつ",
+    "meaning": "유출"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "尽くす",
+    "reading": "つくす",
+    "meaning": "최선을 다하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "頻繁に",
+    "reading": "ひんぱんに",
+    "meaning": "빈번하게"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "へとへとに",
+    "reading": "へとへとに",
+    "meaning": "몹시 지쳐서 힘이 없는 모양"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "切り出す",
+    "reading": "きりだす",
+    "meaning": "말을 꺼내다, 시작하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "かねがね",
+    "reading": "かねがね",
+    "meaning": "전부터, 미리"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "以前から",
+    "reading": "いぜんから",
+    "meaning": "전부터"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "故意に",
+    "reading": "こいに",
+    "meaning": "고의로"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "わざと",
+    "reading": "わざと",
+    "meaning": "일부러"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "お詫びした",
+    "reading": "おわびした",
+    "meaning": "사죄했다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "謝った",
+    "reading": "あやまった",
+    "meaning": "사과했다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "意気込み",
+    "reading": "いきごみ",
+    "meaning": "기세, 패기"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "意欲",
+    "reading": "いよく",
+    "meaning": "의욕"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "おびえて",
+    "reading": "おびえて",
+    "meaning": "무서워서"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "怖がって",
+    "reading": "こわがって",
+    "meaning": "무서워서"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "安堵した",
+    "reading": "あんどした",
+    "meaning": "안도했다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "ほっとした",
+    "reading": "ほっとした",
+    "meaning": "안심했다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "端的に",
+    "reading": "たんてきに",
+    "meaning": "단적으로"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "明白に",
+    "reading": "めいはくに",
+    "meaning": "명백하게"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "わずらわしい",
+    "reading": "わずらわしい",
+    "meaning": "번거로운, 귀찮은"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "面倒な",
+    "reading": "めんどうな",
+    "meaning": "귀찮은"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "かろうじて",
+    "reading": "かろうじて",
+    "meaning": "겨우, 간신히"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "なんとか",
+    "reading": "なんとか",
+    "meaning": "그럭저럭, 간신히"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "自尊心",
+    "reading": "じそんしん",
+    "meaning": "자존심"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "プライド",
+    "reading": "プライド",
+    "meaning": "프라이드, 자존심"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "ささいな",
+    "reading": "ささいな",
+    "meaning": "사소한"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "小さな",
+    "reading": "ちいさな",
+    "meaning": "작은"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "戸惑って",
+    "reading": "とまどって",
+    "meaning": "당황해서"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "困って",
+    "reading": "こまって",
+    "meaning": "곤란해서, 난처해서"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "閑静",
+    "reading": "かんせい",
+    "meaning": "조용함, 고요함"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "たやすい",
+    "reading": "たやすい",
+    "meaning": "쉽다, 용이하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "察する",
+    "reading": "さっする",
+    "meaning": "헤아리다, 살피다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "内訳",
+    "reading": "うちわけ",
+    "meaning": "내역, 명세"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "食い違う",
+    "reading": "くいちがう",
+    "meaning": "어긋나다, 엇갈리다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "過密",
+    "reading": "かみつ",
+    "meaning": "과밀함, 빽빽함"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "規制",
+    "reading": "きせい",
+    "meaning": "규제"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "入手",
+    "reading": "にゅうしゅ",
+    "meaning": "입수"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "素早い",
+    "reading": "すばやい",
+    "meaning": "재빠르다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "経緯",
+    "reading": "けいい",
+    "meaning": "경위"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "退く",
+    "reading": "しりぞく",
+    "meaning": "물러나다, 후퇴하다"
+  },
+  {
+    "year": 2016,
+    "part": "기출 어휘",
+    "word": "還元",
+    "reading": "かんげん",
+    "meaning": "환원"
+  }
+]
